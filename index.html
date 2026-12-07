@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hai Ganteng ✨</title>
+    <style>
+        :root {
+            --bg-color: #fff5f5;
+            --primary-color: #ff7675;
+            --secondary-color: #fab1a0;
+            --text-color: #2d3436;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        header h1 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            font-size: 2rem;
+        }
+
+        header p {
+            font-size: 0.95rem;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin: 25px 0 15px;
+            font-weight: 600;
+        }
+
+        .mood-booster img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--secondary-color);
+            margin-bottom: 10px;
+        }
+
+        .mood-booster p {
+            font-style: italic;
+            font-size: 0.9rem;
+            color: #636e72;
+            padding: 0 10px;
+        }
+
+        .coupon-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .coupon {
+            background: linear-gradient(135deg, #fff, #fff9f9);
+            border: 2px dashed var(--secondary-color);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: left;
+            position: relative;
+        }
+
+        .coupon-title {
+            font-weight: bold;
+            color: var(--primary-color);
+            font-size: 1rem;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .coupon-desc {
+            font-size: 0.85rem;
+            color: #555;
+        }
+
+        .coupon-desc ol {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+
+        .letter-box {
+            background-color: #fff9f9;
+            border-left: 4px solid var(--primary-color);
+            padding: 15px;
+            border-radius: 0 12px 12px 0;
+            text-align: left;
+            font-size: 0.92rem;
+            margin-bottom: 35px;
+        }
+
+        .cta-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn {
+            display: block;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: none;
+            width: 100%;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 118, 117, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #ff6362;
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background-color: #eaeaea;
+            color: #636e72;
+            font-size: 0.85rem;
+        }
+
+        /* Modal / Alert Styling untuk Tombol Kedua */
+        #status-message {
+            display: none;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: var(--primary-color);
+            background-color: #fff0f0;
+            padding: 10px;
+            border-radius: 8px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; } to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Hai Ganteng ✨</h1>
+            <p>Selamat datang di ruang kecil kita...</p>
+        </header>
+
+        <!-- Bagian 2: Mood Booster -->
+        <div class="mood-booster">
+            <!-- GANTI 'foto-kamu.jpg' dengan URL foto wajah lucumu -->
+            <img src="foto-aku.png" alt="Foto Lucu Aku">
+            <p>"Ini mukaku waktu nungguin kamu selesai BT. Jangan didiamin lama-lama ya, nanti mukanya permanen begini 🥺"</p>
+            <p style="font-size: 0.75rem; margin-top: 5px; color: #b2bec3;">(Karena belum sempat foto berdua, isi website ini diganti kejutan kupon di bawah ya!)</p>
+        </div>
+
+        <!-- Bagian 3: Kupon -->
+        <div class="section-title">🎟️ Koleksi Kupon Spesial</div>
+        <div class="coupon-container">
+            <div class="coupon">
+                <div class="coupon-title">🎟️ Kupon Free Dipuk-puk / Dipeluk</div>
+                <div class="coupon-desc">Bisa diklaim langsung kalau kamu lagi ngerasa capek banget sehabis kerja nanti.</div>
+            </div>
+            <div class="coupon">
+                <div class="coupon-title">🎟️ Kupon Camilan atau Kopi Kesukaan</div>
+                <div class="coupon-desc">Bisa ditukarkan pas nanti aku main-main ke tempat kamu ya!</div>
+            </div>
+            <div class="coupon">
+                <div class="coupon-title">🎟️ Kupon VIP Kenyamanan Total (3-in-1)</div>
+                <div class="coupon-desc">
+                    <ol>
+                        <li><b>Full Dengerin Kamu:</b> Aku siap duduk manis dengerin semua keluh kesahmu tanpa dipotong atau digurui.</li>
+                        <li><b>Nemenin Hobimu:</b> Siap nemenin mabar game atau nonton film kesukaanmu seharian pas kita lagi santai.</li>
+                        <li><b>Pijat Pundak Gratis:</b> Pas ketemu nanti, kupon ini bisa dituker sama pijat pundak & tangan gratis biar capek kerjamu hilang!</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bagian 4: Surat Pendek -->
+        <div class="section-title">✍️ Surat Pendek Buat Kamu</div>
+        <div class="letter-box">
+            Hai sayang, karena kemarin kamu butuh waktu sendiri, hari ini gimana? Udah lebih mendingan belum?<br><br>
+            Aku sengaja bikin website ini cuma mau ngecek kabar kamu aja setelah seharian kemarin istirahat. <b>Semoga hari ini mood-mu udah jauh lebih baik dan selalu semangat kerjanya siang nanti ya!</b><br><br>
+            Kalau nanti kamu udah senggang, udah tenang, dan siap buat ngobrol atau cerita lagi, kabari aku ya. Aku selalu ada di sini buat kamu.
+        </div>
+
+        <!-- Bagian 5: Call to Action -->
+                <!-- Bagian 5: Call to Action -->
+        <div class="section-title">Gimana Mood-mu Sekarang? 💬</div>
+        <div class="cta-container">
+            <!-- TOMBOL 1: UDAH GA BT -->
+            <!-- GANTI nomor 628xxxxxxxxxx dengan nomor WA kamu -->
+            <a href="https://wa.link/eaz8mg" class="btn btn-primary" target="_blank">
+                Aku udah gak BT, mau chat kamu sekarang ❤️
+            </a>
+            
+            <!-- TOMBOL 2: MASIH BUTUH WAKTU -->
+            <!-- GANTI nomor 628xxxxxxxxxx dengan nomor WA kamu -->
+            <a href="https://wa.link/eaz8mg" class="btn btn-secondary" target="_blank">
+                Aku masih butuh waktu bentar lagi, tapi makasih ya websitenya...
+            </a>
+        </div>
+
+        <div id="status-message">Gak apa-apa kok, ambil waktu sebanyak yang kamu butuhin ya. Aku tungguin di sini 🥰</div>
+    </div>
+
+    <script>
+        function showStillNeedTime() {
+            document.getElementById('status-message').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
